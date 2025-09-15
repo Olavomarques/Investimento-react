@@ -24,4 +24,4 @@ npm start
 ```
 
 ## 🖼️ Imagem
-![Investimento Screenshot]
+![Texto alternativo](./assets/images/Captura%20de%20tela%202025-07-28%20095708%20(1).png)
